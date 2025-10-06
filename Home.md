@@ -5,7 +5,7 @@ Welcome to the Persian Utils library documentation. This comprehensive Java libr
 ## Quick Links
 
 - [Installation & Getting Started](#installation)
-- [Usage Guide](usage.md)
+- [Usage Guide](Usage-Guide)
 - [API Reference](api.md)
 - [Code Examples](examples.md)
 - [GitHub Repository](https://github.com/jamalianpour/persian-utils)
@@ -26,22 +26,22 @@ Welcome to the Persian Utils library documentation. This comprehensive Java libr
 ### 📅 Date & Time
 Complete Jalali (Persian/Shamsi) calendar implementation with conversion, formatting, and holiday support.
 
-[Learn more →](usage.md#jalali-date)
+[Learn more →](Usage-Guide#jalali-date)
 
 ### 🔢 Number Utilities
 Convert between Persian, Arabic, and English digits. Format numbers with separators and convert to words.
 
-[Learn more →](usage.md#number-utilities)
+[Learn more →](Usage-Guide#number-utilities)
 
 ### 📝 Text Processing
 Detect, normalize, and process Persian text with support for direction detection and URL slug generation.
 
-[Learn more →](usage.md#text-processing)
+[Learn more →](Usage-Guide#text-processing)
 
 ### ✅ Validation
 Validate Iranian national IDs, IBANs, phone numbers, postal codes, and ATM cards.
 
-[Learn more →](usage.md#validation)
+[Learn more →](Usage-Guide#validation)
 
 ## Quick Start
 
@@ -64,7 +64,7 @@ boolean valid = IranianNationalId.isValid("0499370899");
 
 ## Documentation Sections
 
-### [Usage Guide](usage.md)
+### [Usage Guide](Usage-Guide)
 Comprehensive guide covering all features with detailed explanations and examples.
 
 ### [API Reference](api.md)
